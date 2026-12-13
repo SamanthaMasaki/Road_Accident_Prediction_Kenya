@@ -1,0 +1,39 @@
+﻿# Python environment
+.venv/
+venv/
+env/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Secrets and environment settings
+.env
+.env.*
+!.env.example
+
+# Large geospatial files
+*.gpkg
+*.gpkg-*
+*.zip
+*.7z
+*.rar
+
+# Large external source data
+data/external/
+
+# Temporary Office files
+~$*
+
+# Streamlit settings
+.streamlit/secrets.toml
+
+# Dashboard backup versions
+dashboard/app_backup.py
+dashboard/app_before_predictor_cleanup.py
+dashboard/app_before_road_map.py
